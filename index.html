@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Snejana Onopka | Home</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@400&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="bg-main-light text-main-dark antialiased min-h-screen flex flex-col pt-20">
+    <nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-light">
+        <div class="flex justify-between items-center max-w-7xl mx-auto px-6 h-18">
+            <a class="font-serif-title text-3xl tracking-tighter" href="index.html">Snejana Onopka</a>
+            <div class="hidden md:flex gap-8 items-center text-xs font-medium uppercase tracking-widest">
+                <a class="text-accent-brown border-b border-accent-brown pb-1" href="./index.html">Home</a>
+                <a class="text-muted-gray/70 hover-link" href="./pages/Biography.html">Biography</a>
+                <a class="text-muted-gray/70 hover-link" href="./pages/portfolio.html">Portfolio</a>
+                <a class="text-muted-gray/70 hover-link" href="./pages/contact.html">Contacts</a>
+            </div>
+            <button class="md:hidden p-2"><span class="material-symbols-outlined">menu</span></button>
+        </div>
+    </nav>
+    <main class="flex-grow max-w-7xl w-full mx-auto px-6 py-12 flex flex-col justify-center">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <div class="lg:col-span-5 space-y-6 order-2 lg:order-1">
+                <h2 class="text-xs font-medium uppercase tracking-widest text-secondary-gray">Модель високої моди</h2>
+                <h1 class="font-serif-title text-5xl md:text-7xl leading-none">Ера ікони</h1>
+                <p class="text-lg text-muted-gray leading-relaxed">
+                   Сніжана Онопко — супермодель українського походження, яка стала однією з найяскравіших та найвпливовіших фігур у світовій індустрії моди 2000-х років. Її витончена краса, унікальна «неземна» зовнішність та фірмова витончена хода назавжди змінили стандарти high fashion, зробивши її музою для найвидатніших дизайнерів сучасності.
+                </p>
+                <div class="pt-4">
+                    <a href="./pages/portfolio.html" class="btn-primary py-4 px-8 inline-block">Переглянути портфоліо</a>
+                </div>
+            </div>
+            
+            <div class="lg:col-span-7 order-1 lg:order-2">
+                <div class="img-zoom-container rounded-lg aspect-[4/5] bg-block-gray">
+                    <img src="./img/Молодда Сніжана.jpg" alt="Snejana Onopka Hero" class="w-full h-full object-cover" >
+                </div>
+            </div>
+        </div>
+        <section class="philosophy">
+            <blockquote class="main-quote">
+                "Мода — це те, що вам пропонують чотири рази на рік дизайнери. Стиль — це те, що ви вибираєте."
+            </blockquote>
+            <p class="section-label">Філософія</p>
+        </section>
+    </main>
+    <footer class="w-full py-12 bg-block-gray border-t border-light flex flex-col md:flex-row justify-between items-center px-6 space-y-4 md:space-y-0 text-sm mt-auto">
+        <div class="font-serif-title text-2xl">Snejana Onopka</div>
+        <div class="text-muted-gray text-center md:text-left">© 2026 Snejana Onopka. All rights reserved.</div>
+        <div class="flex gap-6 text-xs font-medium uppercase tracking-widest text-muted-gray">
+            <a class="hover-link" href="https://www.instagram.com/snejanaonopka15" target="_blank">Instagram</a>
+            <a class="hover-link" href="#">Terms</a>
+            <a class="hover-link" href="#">Privacy</a>
+        </div>
+    </footer>
+
+</body>
+</html>
